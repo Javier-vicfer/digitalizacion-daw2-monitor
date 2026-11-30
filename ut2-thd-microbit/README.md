@@ -1,4 +1,5 @@
 🍇 Bodega Inteligente – UT2
+
 Descripción
 Proyecto IoT para una bodega de vinos de la D.O. Rueda, utilizando una placa Micro:bit v2 para controlar las condiciones ambientales.
 Funcionamiento
